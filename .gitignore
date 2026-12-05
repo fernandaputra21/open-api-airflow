@@ -1,0 +1,7 @@
+*.json
+*.xlsx
+*.env
+*.duckdb
+*.duckdb.wal
+*.cfg
+logs/
